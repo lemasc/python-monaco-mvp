@@ -1,0 +1,27 @@
+{
+  "name": "monaco-mvp",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "@codingame/esbuild-import-meta-url-plugin": "^1.0.3",
+    "@codingame/monaco-vscode-python-default-extension": "^22.1.9",
+    "@typefox/pyright-browser": "^1.1.299",
+    "@vscode/vscode-languagedetection": "^1.0.22",
+    "fflate": "^0.8.2",
+    "monaco-editor": "npm:@codingame/monaco-vscode-editor-api@^22.1.9",
+    "monaco-languageclient": "^10.2.0",
+    "vscode": "npm:@codingame/monaco-vscode-extension-api@^22.1.9",
+    "vscode-oniguruma": "^2.0.1",
+    "vscode-textmate": "^9.2.1"
+  }
+}

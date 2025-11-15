@@ -1,0 +1,4 @@
+publicHoistPattern:
+  - '@codingame/monaco-vscode-*'
+onlyBuiltDependencies:
+  - esbuild
